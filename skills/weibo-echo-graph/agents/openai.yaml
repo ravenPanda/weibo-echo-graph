@@ -1,0 +1,4 @@
+interface:
+  display_name: "EchoGraph 回声增长图谱"
+  short_description: "把微博弱信号编译为可追溯、可证伪、可复盘的内容实验"
+  default_prompt: "Use $weibo-echo-graph to turn receipt-bound Weibo signals into one human-reviewed local experiment and close it into a non-causal learning card."

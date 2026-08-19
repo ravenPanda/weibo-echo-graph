@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "package": "weibo-echo-graph",
+  "version": "1.0.0",
+  "generated_at": "2026-08-19T00:00:00Z",
+  "hash_algorithm": "SHA-256",
+  "integrity_scope": "all regular payload files except MANIFEST.json and checksums.sha256",
+  "file_count": 35,
+  "total_bytes": 363476,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 77,
+      "sha256": "d0af43aacef32a143f4692209d3c9ca53af73f7948b4e8b90fa0cfbd6de30c1d"
+    },
+    {
+      "path": "docs/assets/echograph-learning-card.png",
+      "bytes": 226298,
+      "sha256": "787d0507045f34c442fb64e1db6b9756035ab1e00c70b599dd210af8cde14e42"
+    },
+    {
+      "path": "install.ps1",
+      "bytes": 3955,
+      "sha256": "84c6fdec95210c7aa9d55edc55d6d0ff87ace7cb497c9633d049d98f7cf2c210"
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "bytes": 1723,
+      "sha256": "426cc438aeee83144efc6bdbcf8a36467fbda6a6a58e6098e9295115b9bb12a9"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 4790,
+      "sha256": "b59415c28bce96c3fc64ad03034fc2eb7ed6ff3fde2e230a5e9b2cf42cf29250"
+    },
+    {
+      "path": "OPERATOR_VALIDATION_GUIDE.md",
+      "bytes": 11374,
+      "sha256": "a5b41e3325d4f3978ab3598c68f76af6b91366f154e4c9dd7c7222d073194db8"
+    },
+    {
+      "path": "PRIVACY.md",
+      "bytes": 1071,
+      "sha256": "56d1c41149798b2a28931a9c803a4cfd8d57c65fa6efc60766d9356e1c725c91"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6583,
+      "sha256": "ccdc88150515c506f0d11c6e34ee2530e5dc3d5171e5f420cababcf66f8508e6"
+    },
+    {
+      "path": "scripts/build_release.ps1",
+      "bytes": 2416,
+      "sha256": "18a254234408635b0b87dff83749a8b3b0585831c688ee231d0003c3176dfcd8"
+    },
+    {
+      "path": "scripts/refresh_release_integrity.ps1",
+      "bytes": 2175,
+      "sha256": "b2b3d609c5b9f3ecdd97bd74af51072c0f4dc2ddfc77e15ddf5838207cc90785"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1461,
+      "sha256": "4747bb13ae500544f45f7f0ef8e48095d4b15efcb7088bb17921dc59f255b107"
+    },
+    {
+      "path": "skills/weibo-echo-graph/agents/openai.yaml",
+      "bytes": 326,
+      "sha256": "fa333b92566db3c11dcbaed8e443c44d871245bf5470f4c5282b48fe20f6930f"
+    },
+    {
+      "path": "skills/weibo-echo-graph/assets/synthetic-decision.json",
+      "bytes": 1490,
+      "sha256": "f5f98173f830887a032739ddfbfd8529e7077a253ae1ba6a7edfeb1c55c7dd9b"
+    },
+    {
+      "path": "skills/weibo-echo-graph/assets/synthetic-outcome.json",
+      "bytes": 968,
+      "sha256": "45d35c7e8c40abc43cce8919872ecf22fcf6c0f5ffb33490f35436f11c491eda"
+    },
+    {
+      "path": "skills/weibo-echo-graph/assets/synthetic-sample.json",
+      "bytes": 2984,
+      "sha256": "40dbb8b9b334f1eb875c90bdaf8d3c835e392c59a43f77707968f41ec3a529e4"
+    },
+    {
+      "path": "skills/weibo-echo-graph/LICENSE_SCOPE.md",
+      "bytes": 874,
+      "sha256": "5b0ddc698de4753f6d32e4ceffc78ec1bd81979d7896aae4bdc0da8b78704f7b"
+    },
+    {
+      "path": "skills/weibo-echo-graph/LICENSE.md",
+      "bytes": 4790,
+      "sha256": "b59415c28bce96c3fc64ad03034fc2eb7ed6ff3fde2e230a5e9b2cf42cf29250"
+    },
+    {
+      "path": "skills/weibo-echo-graph/references/CLI_ROUTING.md",
+      "bytes": 1148,
+      "sha256": "f1039da84d9ed5f9b649f13b6e9bf0a2400fe872aa31960f485627caa6b007bf"
+    },
+    {
+      "path": "skills/weibo-echo-graph/references/DECISION_GATES.md",
+      "bytes": 1594,
+      "sha256": "f8d39ddfac3491d52d714e29bb1be25c6485ff1946630caf4fddfdd27b3f2fa2"
+    },
+    {
+      "path": "skills/weibo-echo-graph/references/GRAPH_CONTRACT.md",
+      "bytes": 1430,
+      "sha256": "16d83f3ca11b87aa4b8f37dbc35aa7326701064055fb4b4cb0dd548e7d3c6ee4"
+    },
+    {
+      "path": "skills/weibo-echo-graph/references/HUMAN_DECISION_CONTRACT.md",
+      "bytes": 1456,
+      "sha256": "f4aad685ab842c6c736dec8ed907d6e1d5165500197fea05eb45e99b90deefee"
+    },
+    {
+      "path": "skills/weibo-echo-graph/references/OUTCOME_REVIEW_CONTRACT.md",
+      "bytes": 1394,
+      "sha256": "0077797c59f8b906db151c586499541e94b76cb19617a7fdc15fd680a571cce7"
+    },
+    {
+      "path": "skills/weibo-echo-graph/references/SAFETY_AND_PRIVACY.md",
+      "bytes": 915,
+      "sha256": "8c3b4ce125ec8f347de2bf7a57a60e0ccf6a0825f89d270f7730e6ab978464b2"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/_common.py",
+      "bytes": 4241,
+      "sha256": "c2a4b79446d6743572906da730b3e7de9353f5f9f48da632451dd5aee63ebfc9"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/build_echo_graph.py",
+      "bytes": 15999,
+      "sha256": "901c03415773bc17fde4a1da81fa7c2114135809274eebd64ac56af84ab4205f"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/normalize_cli_export.py",
+      "bytes": 9023,
+      "sha256": "48d650fcf5da76cdc9ed90e525b49763ff633cb35ee96b0e81a465ff447c597b"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/plan_cli_calls.py",
+      "bytes": 6065,
+      "sha256": "16da0ff8331cb81df5843b3f12c4c1196e1b517bd06dbfc03aa96c01ab31e742"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/record_experiment_outcome.py",
+      "bytes": 7287,
+      "sha256": "ed4bf68ee209d57b142295770a0a440c8e01c46c7f4b3fc721c8f42c6279a790"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/record_human_decision.py",
+      "bytes": 7966,
+      "sha256": "986e6d480db51cb3ed5b5b6ca467d76df7771a9cefb870fba5d442ae0161af4c"
+    },
+    {
+      "path": "skills/weibo-echo-graph/scripts/selftest.py",
+      "bytes": 15692,
+      "sha256": "328e2d86cd143e939cc5959b8b4190bb62d71769aba586dad137cbb6563b234d"
+    },
+    {
+      "path": "skills/weibo-echo-graph/SKILL.md",
+      "bytes": 6736,
+      "sha256": "903ed77a986ff59920d72a92dd07bfd018b4ac0866a414dc1396f462a90f9028"
+    },
+    {
+      "path": "skills/weibo-echo-graph/THIRD_PARTY_NOTICES.md",
+      "bytes": 886,
+      "sha256": "e6fd796de6c50ab006d47eebbe3a7a6d2f17c454554afa5487c7c03fdb8effd7"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 886,
+      "sha256": "e6fd796de6c50ab006d47eebbe3a7a6d2f17c454554afa5487c7c03fdb8effd7"
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "bytes": 2892,
+      "sha256": "4f7ddf773bcd429b5b49aff5e4c3b048e050e64b41945bb227e8573440e9cf2a"
+    },
+    {
+      "path": "verify.ps1",
+      "bytes": 4511,
+      "sha256": "256907ff02e5af05eca2c8100c02042ff76419fa5995ad8fa2b6619ac2538f5b"
+    }
+  ]
+}

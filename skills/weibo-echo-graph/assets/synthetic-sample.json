@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "evidence_mode": "synthetic",
+  "subject": "AI 客服落地中的证据透明度",
+  "keywords": ["AI客服", "证据", "实测"],
+  "claims": ["让小团队更快判断 AI 客服是否值得试"],
+  "windows": [
+    {"id": "w1", "start_at": "2026-08-18T00:00:00+08:00", "end_at": "2026-08-18T03:00:00+08:00"},
+    {"id": "w2", "start_at": "2026-08-18T06:00:00+08:00", "end_at": "2026-08-18T09:00:00+08:00"}
+  ],
+  "evidence": [
+    {"id": "ev-w1-1", "source_id": "1", "kind": "status", "window_id": "w1", "author_alias": "author-a", "text": "AI客服开始进入小团队试用", "text_sha256": "dbbdc25bfa4f55a027a2d1b0b486512000d91662aede47d1643929c099969c33", "created_at": "2026-08-18T01:00:00+08:00", "receipt_id": "synthetic-w1-search", "source_file_sha256": "1111111111111111111111111111111111111111111111111111111111111111"},
+    {"id": "ev-w2-2", "source_id": "2", "kind": "status", "window_id": "w2", "author_alias": "author-b", "text": "AI客服是否真的省时间，需要实测数据", "text_sha256": "582bdd56668073cdecd64ba625a8bfb66ff1ffda2a6c7cdf34f2499036ff24c7", "created_at": "2026-08-18T06:20:00+08:00", "receipt_id": "synthetic-w2-search", "source_file_sha256": "2222222222222222222222222222222222222222222222222222222222222222"},
+    {"id": "ev-w2-3", "source_id": "3", "kind": "status", "window_id": "w2", "author_alias": "author-c", "text": "小团队开始讨论AI客服的接入门槛", "text_sha256": "ab87213210db0e15d46bdc91fe82a6aea9575626c24804de0a0ce6479b32075a", "created_at": "2026-08-18T06:40:00+08:00", "receipt_id": "synthetic-w2-search", "source_file_sha256": "2222222222222222222222222222222222222222222222222222222222222222"},
+    {"id": "ev-w2-4", "source_id": "4", "kind": "status", "window_id": "w2", "author_alias": "author-d", "text": "AI客服案例需要披露失败边界", "text_sha256": "3c3530248e9eaad8ab9e5ac494fdb365910e5b46371f9fef200229331293c059", "created_at": "2026-08-18T07:10:00+08:00", "receipt_id": "synthetic-w2-search", "source_file_sha256": "2222222222222222222222222222222222222222222222222222222222222222"},
+    {"id": "ev-w2-5", "source_id": "5", "kind": "own_comment", "window_id": "w2", "author_alias": "author-e", "text": "能不能给一个真实案例和对比数据？", "text_sha256": "5f989591f65886a10d12db06f11a8a783dee036dfe71612c477cf4aa540f40cd", "created_at": "2026-08-18T07:30:00+08:00", "receipt_id": "synthetic-w2-own-comments", "source_file_sha256": "3333333333333333333333333333333333333333333333333333333333333333"},
+    {"id": "ev-w2-6", "source_id": "6", "kind": "public_comment", "window_id": "w2", "author_alias": "author-f", "text": "我需要知道具体怎么用，适合什么场景？", "text_sha256": "9a7522b6e751c2c1af31f1f71c05ce955857712dfd1682dacf78463b5cfff8aa", "created_at": "2026-08-18T08:00:00+08:00", "receipt_id": "synthetic-w2-public-comments", "source_file_sha256": "4444444444444444444444444444444444444444444444444444444444444444"}
+  ]
+}

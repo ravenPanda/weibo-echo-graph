@@ -1,0 +1,35 @@
+{
+  "decision": "APPROVE_TEST",
+  "candidate_id": "candidate-b6952c559fd2",
+  "reviewer_alias": "operator-demo",
+  "rationale": "跨来源证据足够支持一次有限的内容实验，但仍需发布后回读验证。",
+  "decided_at": "2026-08-19T01:00:00+08:00",
+  "evidence_ids": [
+    "ev-w1-1",
+    "ev-w2-2",
+    "ev-w2-3",
+    "ev-w2-4",
+    "ev-w2-5",
+    "ev-w2-6"
+  ],
+  "experiment": {
+    "title": "AI 客服值不值得小团队试？用案例、对比与失败边界回答",
+    "hypothesis": "补充案例、对比数据和失败边界，会带来更多与适用场景和试用步骤相关的有效评论。",
+    "content_format": "图文长帖（清单体）",
+    "target_audience": "正在评估 AI 客服、但缺少真实案例与失败边界的小团队负责人",
+    "success_metric": "发布后 24 小时内，至少出现 3 条与适用场景、证据或试用步骤相关的有效评论。",
+    "baseline": "上一条同主题内容的有效场景评论为 0；本基线仅用于合成演示。",
+    "falsification_condition": "观察窗内没有出现任何与适用场景、证据或试用步骤相关的有效评论。",
+    "observation_window_hours": 24,
+    "stop_conditions": [
+      "证据无法核查",
+      "评论出现隐私风险",
+      "观察窗结束仍无有效场景追问"
+    ],
+    "risk_acknowledgements": [
+      "evidence_scope_reviewed",
+      "observational_not_causal",
+      "publication_requires_new_authorization"
+    ]
+  }
+}
